@@ -1,6 +1,14 @@
 {
   "default_current_country_num": 528,
   "next_up_trips": [
+    {
+      "num": -6,
+      "iso3": "GBR",
+      "name": "the united kingdom (england)",
+      "status": "next",
+      "depart": "2026-12-30T21:00:00Z",
+      "return": "2027-01-04T11:30:00Z"
+    }
   ],
   "countries": [
     {
